@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".View_You_Are_Complaints">
+
+   <TextView
+       android:id="@+id/ComplaintHeader"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_gravity="center"
+       android:layout_marginTop="20dp"
+       android:layout_marginBottom="10dp"
+       android:text="My Complaint"
+       android:textColor="@color/kokmi"
+       android:textSize="22sp"
+       android:textStyle="bold" />
+
+   <FrameLayout
+       android:layout_width="match_parent"
+       android:layout_height="match_parent">
+
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@+id/recycler_view"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent" />
+
+      <TextView
+          android:id="@+id/NoDataComplaints"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_gravity="center"
+          android:gravity="center"
+          android:text="No Complaints Found"
+          android:textColor="#757575"
+          android:textSize="18sp"
+          android:visibility="gone" />
+
+   </FrameLayout>
+
+</LinearLayout>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:weightSum="5">
+
+    <TextView
+        android:id="@+id/rv_uID"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="#BBDEFB"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:padding="10dp" />
+
+    <TextView
+        android:id="@+id/rv_username"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="#F5F5F5"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:padding="10dp" />
+
+    <TextView
+        android:id="@+id/rv_Village"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:padding="10dp" />
+
+    <TextView
+        android:id="@+id/rv_Taluka"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="#BDBDBD"
+        android:gravity="center"
+        android:padding="10dp"
+        android:textColor="@color/black"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/rv_Dist"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="#C8E6C9"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:padding="10dp" />
+
+</LinearLayout>

@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ग्रामस्वराज्य</string>
+    <string name="welcome_heading">ग्रामस्वराज्य</string>
+    <string name="slogan">तंत्रज्ञानाच्या माध्यमातून ग्रामपंचायत सबलीकरण</string>
+    <string name="choose_lang">तुमची पसंतीची भाषा निवडा</string>
+    <string name="next_btn">पुढील</string>
+    <string name="login_title">लॉगिन</string>
+    <string name="user_id">वापरकर्ता नाव</string>
+    <string name="password">पासवर्ड</string>
+    <string name="forgot_pass">पासवर्ड विसरलात?</string>
+    <string name="register_text">खाते नाही? नोंदणी करा</string>
+    <string name="login_btn">प्रवेश करा</string>
+
+    <string-array name="language_selector">
+        <item>भाषा निवडा</item>
+        <item>मराठी</item>
+        <item>English</item>
+    </string-array>
+
+    <string-array name="district_list">
+        <item>जिल्हा निवडा</item>
+        <item>रायगड</item>
+        <item>रत्नागिरी</item>
+        <item>सिंधुदुर्ग</item>
+    </string-array>
+
+    <string-array name="taluka_raigad">
+        <item>तालुका निवडा</item>
+        <item>रोहा</item>
+        <item>माणगाव</item>
+        <item>महाड</item>
+        <item>पोलादपूर</item>
+    </string-array>
+
+    <string-array name="taluka_ratnagiri">
+        <item>तालुका निवडा</item>
+        <item>खेड</item>
+        <item>गुहागर</item>
+        <item>चिपळूण</item>
+        <item>राजापूर</item>
+    </string-array>
+
+    <string-array name="taluka_sindhudrg">
+        <item>तालुका निवडा</item>
+        <item>देवगड</item>
+        <item>मालवण</item>
+        <item>कुडाळ</item>
+        <item>वेंगुर्ला</item>
+        <item>सावंतवाडी</item>
+    </string-array>
+
+    <string-array name="village_roha">
+        <item>गाव निवडा</item>
+        <item>आंबेवाडी</item>
+        <item>कोलाड</item>
+        <item>नागोठणे</item>
+        <item>ताम्हणशेत</item>
+        <item>भातसई</item>
+    </string-array>
+
+    <string-array name="village_mangaon">
+        <item>गाव निवडा</item>
+        <item>आडघर</item>
+        <item>आमदोशी</item>
+        <item>कादापूर</item>
+        <item>घोटवळ</item>
+        <item>रानवडे कोंड</item>
+    </string-array>
+
+    <string-array name="village_mahad">
+        <item>गाव निवडा</item>
+        <item>आदराई</item>
+        <item>आडे</item>
+        <item>किंजळघर</item>
+        <item>केंदामळुसरे</item>
+        <item>बावळे</item>
+    </string-array>
+
+    <string-array name="village_poladpur">
+        <item>गाव निवडा</item>
+        <item>उमrath</item>
+        <item>चांभारगणी खुर्द</item>
+        <item>कामथे</item>
+        <item>घागर कोंड</item>
+        <item>माटवण</item>
+    </string-array>
+
+    <string-array name="village_khed">
+        <item>गाव निवडा</item>
+        <item>असगणी</item>
+        <item>कशेडी</item>
+        <item>कुंभाड</item>
+        <item>ऐनंवरे</item>
+        <item>सेवेंट</item>
+    </string-array>
+
+    <string-array name="village_guhagar">
+        <item>गाव निवडा</item>
+        <item>आदूर</item>
+        <item>नरवण</item>
+        <item>अंजनवेल</item>
+        <item>वेळणेश्वर</item>
+        <item>पालशेत</item>
+    </string-array>
+
+    <string-array name="village_chiplun">
+        <item>गाव निवडा</item>
+        <item>आद्रे</item>
+        <item>असुर्डे</item>
+        <item>कलंबस्ते</item>
+        <item>काटावाडी</item>
+        <item>चिवेली</item>
+    </string-array>
+
+    <string-array name="village_dapoli">
+        <item>गाव निवडा</item>
+        <item>असोंड</item>
+        <item>उंबरशेत</item>
+        <item>कुडावळे</item>
+        <item>देहेण</item>
+        <item>बोंडिवली</item>
+    </string-array>
+
+    <string-array name="village_rajapur">
+        <item>गाव निवडा</item>
+        <item>आगरवाडी</item>
+        <item>अनसुरे</item>
+        <item>ओणी</item>
+        <item>जैतापूर</item>
+        <item>शेजावली</item>
+    </string-array>
+
+    <string-array name="village_devgad">
+        <item>गाव निवडा</item>
+        <item>कातवण</item>
+        <item>कुणकेश्वर</item>
+        <item>कातवणेश्वर</item>
+        <item>मिठबाव</item>
+        <item>हिंडाळे</item>
+    </string-array>
+
+    <string-array name="village_sawantwadi">
+        <item>गाव निवडा</item>
+        <item>आजगाव</item>
+        <item>इन्सुली</item>
+        <item>कलंबिस्त</item>
+        <item>कुणकेरी</item>
+        <item>निरवडे</item>
+    </string-array>
+
+    <string-array name="village_malvan">
+        <item>गाव निवडा</item>
+        <item>असगणी</item>
+        <item>अंगणेवाडी</item>
+        <item>गोळवण</item>
+        <item>पोईप</item>
+        <item>बेलाचीवाडी</item>
+    </string-array>
+
+    <string-array name="village_kudal">
+        <item>गाव निवडा</item>
+        <item>आकेरी</item>
+        <item>अंदुर्ले</item>
+        <item>कसाल</item>
+        <item>चेेंडवण</item>
+        <item>पावशी</item>
+    </string-array>
+
+    <string-array name="village_vengurla">
+        <item>गाव निवडा</item>
+        <item>अरवली</item>
+        <item>दाभोली</item>
+        <item>म्हापण</item>
+        <item>रेडी</item>
+        <item>सोनुर्ली</item>
+    </string-array>
+
+    <string-array name="categories">
+        <item>श्रेणी निवडा</item>
+        <item>प्रमाणपत्र</item>
+        <item>तक्रार</item>
+        <item>कल्याणकारी योजना</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="certificate_services">
+        <item>सेवा निवडा</item>
+        <item>जन्म दाखला</item>
+        <item>मृत्यू दाखला</item>
+        <item>उत्पन्नाचा दाखला</item>
+        <item>जातीचा दाखला</item>
+        <item>रहिवासी दाखला</item>
+    </string-array>
+
+    <string-array name="complaint_services">
+        <item>सेवा निवडा</item>
+        <item>पाण्याची समस्या</item>
+        <item>वीज समस्या</item>
+        <item>रस्त्याची समस्या</item>
+        <item>कचरा समस्या</item>
+        <item>पथदिव्यांची समस्या</item>
+    </string-array>
+
+    <string-array name="welfare_services">
+        <item>सेवा निवडा</item>
+        <item>पेन्शन सेवा</item>
+        <item>शिष्यवृत्ती मदत</item>
+        <item>रेशन कार्ड सेवा</item>
+        <item>सरकारी योजना मदत</item>
+    </string-array>
+
+    <string-array name="other_services">
+        <item>सेवा निवडा</item>
+        <item>सामान्य चौकशी</item>
+        <item>अधिकाऱ्यांसोबत भेट</item>
+        <item>कागदपत्र पडताळणी</item>
+        <item>अर्जाचा पाठपुरावा</item>
+        <item>इतर सेवा</item>
+    </string-array>
+</resources>

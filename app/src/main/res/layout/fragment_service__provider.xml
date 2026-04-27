@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/form_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Service Provider"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="10dp"
+            android:background="@drawable/frame6"
+            android:textColor="@color/black" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/white"
+            app:contentPadding="10dp"
+            android:layout_marginTop="10dp"
+            android:elevation="10dp">
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:rowCount="5"
+                android:alignmentMode="alignMargins">
+
+                <TextView
+                    android:id="@+id/label_user"
+                    android:text="Username:"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/userS"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter username"
+                    android:textColor="@color/black"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/label_email"
+                    android:text="Email:"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/emailS"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter email"
+                    android:textColor="@color/black"
+                    android:inputType="textEmailAddress"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/label_mobile"
+                    android:text="Mobile:"
+                    android:textSize="20sp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/mobileS"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter mobile"
+                    android:textColor="@color/black"
+                    android:inputType="phone"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/label_pass"
+                    android:text="Password:"
+                    android:textSize="20sp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/passwordS"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter password"
+                    android:textColor="@color/black"
+                    android:inputType="textPassword"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/label_con_pass"
+                    android:text="Confirm Password:"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/Con_Pass_S"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Confirm password"
+                    android:textColor="@color/black"
+                    android:inputType="textPassword"
+                    android:textSize="18sp" />
+            </GridLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/location_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Grampanchayat Details"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="10dp"
+            android:background="@drawable/frame6"
+            android:textColor="@color/black"
+            android:layout_marginTop="15dp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/white"
+            android:layout_marginTop="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:id="@+id/label_select_loc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Select District, Taluka and Village"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <Spinner
+                    android:id="@+id/Select_district"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="30dp"
+                    android:background="@android:drawable/btn_dropdown"
+                    android:popupBackground="@color/black"
+                    />
+
+                <Spinner
+                    android:id="@+id/Select_taluka"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@android:drawable/btn_dropdown"
+                    android:layout_marginTop="10dp"
+                    android:popupBackground="@color/black"
+                    />
+
+                <Spinner
+                    android:id="@+id/Select_village"
+                    android:layout_width="match_parent"
+                    android:popupBackground="@color/black"
+                    android:layout_height="wrap_content"
+                    android:background="@android:drawable/btn_dropdown"
+                    android:layout_marginTop="10dp"
+                    />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/submit_S"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginTop="15dp" />
+
+    </LinearLayout>
+</ScrollView>

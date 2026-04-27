@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Register_page"
+    android:padding="20dp"
+    android:background="@drawable/background">
+
+    <LinearLayout
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="GARMSWARAJ"
+            android:textColor="@color/kokmi"
+            android:textSize="30dp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create New Account"
+            android:textColor="@color/bl"
+            android:textSize="20dp"
+            android:textStyle="bold" />
+
+
+        <EditText
+            android:id="@+id/fullC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="#e4e4d9"
+            android:drawableLeft="@drawable/full_name"
+            android:gravity="center"
+            android:hint="Full Name"
+            android:textColor="@color/black"
+            android:padding="10dp"
+            android:textColorHint="@color/black"
+            android:textStyle="italic" />
+        <!-- mobile number -->
+
+        <EditText
+            android:id="@+id/mobC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:inputType="phone"
+            android:background="#e4e4d9"
+            android:textColor="@color/black"
+            android:drawableLeft="@drawable/phone"
+            android:gravity="center"
+            android:hint="Mobile Number"
+            android:padding="10dp"
+            android:textColorHint="@color/black"
+            android:textStyle="italic" />
+
+
+
+        <EditText
+            android:id="@+id/EmailC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="@color/black"
+            android:background="#e4e4d9"
+            android:drawableLeft="@drawable/email"
+            android:gravity="center"
+            android:hint="Email Address"
+            android:padding="10dp"
+            android:textColorHint="@color/black"
+            android:textStyle="italic"
+            />
+
+
+        <EditText
+            android:id="@+id/passwprdC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="@color/black"
+            android:background="#e4e4d9"
+            android:inputType="textPassword"
+            android:drawableLeft="@drawable/password"
+            android:gravity="center"
+            android:hint="Password"
+            android:padding="10dp"
+            android:textColorHint="@color/black"
+            android:textStyle="italic"
+         />
+
+        <EditText
+            android:id="@+id/confpasswprdC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="@color/black"
+            android:background="#e4e4d9"
+            android:drawableLeft="@drawable/password"
+            android:gravity="center"
+            android:inputType="textPassword"
+            android:hint="Confirm Password"
+            android:padding="10dp"
+            android:textColorHint="@color/black"
+            android:textStyle="italic"
+            />
+
+        <Button
+            android:id="@+id/registerC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:backgroundTint="@color/Green"
+            android:gravity="center"
+            android:text="Register now !! "
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@+id/txtAccount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="18dp"
+            android:layout_marginTop="20dp"
+            android:text="Already have be account ? Login"
+            android:textColor="@color/black"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</FrameLayout>

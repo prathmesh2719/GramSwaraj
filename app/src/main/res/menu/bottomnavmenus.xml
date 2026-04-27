@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:title="Post"
+        android:icon="@drawable/add_user"
+        android:id="@+id/post"/>
+
+    <item
+        android:title="Create"
+        android:icon="@drawable/baseline_list_24"
+        android:id="@+id/create"/>
+
+    <item
+        android:title="You Are Post"
+        android:icon="@drawable/baseline_update_24"
+        android:id="@+id/you_are"/>
+
+    <item
+        android:title="Draft"
+        android:icon="@drawable/baseline_design_services_24"
+        android:id="@+id/draft"/>
+
+</menu>

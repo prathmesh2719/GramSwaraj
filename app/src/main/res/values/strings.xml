@@ -1,0 +1,241 @@
+<resources>
+
+    <string name="app_name">GramSwaraj</string>
+    <string name="welcome_heading">GRAMSWARAJ</string>
+    <string name="slogan">Empowering Grampanchayat through Technology</string>
+    <string name="choose_lang">Choose your preferred language</string>
+    <string name="next_btn">Next</string>
+    <string name="login_title">Login</string>
+    <string name="user_id">Username</string>
+    <string name="password">Password</string>
+    <string name="forgot_pass">Forgot Password?</string>
+    <string name="register_text">Don\'t have an account? Sign Up</string>
+    <string name="login_btn">Login</string>
+
+    <string-array name="language_selector">
+        <item>Select Language</item>
+        <item>मराठी</item>
+        <item>English</item>
+
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!--    district list -->
+    <string-array name="district_list">
+        <item>Select District</item>
+        <item>Raigad</item>
+        <item>Ratnagiri</item>
+        <item>Sindhudurg</item>
+    </string-array>
+
+    <!--    Taluka for raigad-->
+    <string-array name="taluka_raigad">
+        <item>Select Taluka</item>
+        <item>Roha</item>
+        <item>Mangaon</item>
+        <item>Mahad</item>
+        <item>Poladpur</item>
+    </string-array>
+
+    <!--    Taluka for Ratnagiri-->
+    <string-array name="taluka_ratnagiri">
+        <item>Select Taluka</item>
+        <item>Khed</item>
+        <item>Guhagar</item>
+        <item>Chiplun</item>
+        <item>Rajapur</item>
+    </string-array>
+
+    <!--    Taluka for Sindhudurg-->
+    <string-array name="taluka_sindhudrg">
+        <item>Select Taluka</item>
+        <item>Devgad</item>
+        <item>Malvan</item>
+        <item>Kudal</item>
+        <item>Vengurla</item>
+        <item>Sawantwadi</item>
+    </string-array>
+
+    <!--    village for Raigad Taluka-->
+    <string-array name="village_roha">
+        <item>Select Village</item>
+        <item>Ambewadi</item>
+        <item>Kolad</item>
+        <item>Nagothane</item>
+        <item>Tamhanshet</item>
+        <item>Bhatsai</item>
+    </string-array>
+
+    <string-array name="village_mangaon">
+        <item>Select Village</item>
+        <item>Aadghar</item>
+        <item>Amdoshi</item>
+        <item>Kadapur</item>
+        <item>Ghotval</item>
+        <item>Ranawade Kond</item>
+    </string-array>
+
+
+    <string-array name="village_mahad">
+        <item>Select Village</item>
+        <item>Adrai</item>
+        <item>Aade</item>
+        <item>Kinjalghar</item>
+        <item>Kendamalussare</item>
+        <item>Bawale</item>
+    </string-array>
+
+
+    <string-array name="village_poladpur">
+        <item>Select Village</item>
+        <item>Umarath</item>
+        <item>Chambhargani Khurd</item>
+        <item>Kamthe</item>
+        <item>Ghagar kond</item>
+        <item>Matwan</item>
+    </string-array>
+
+    <!--    village for Ratnagiri Taluka-->
+    <string-array name="village_khed">
+        <item>Select Village</item>
+        <item>Asagani</item>
+        <item>Kashedi</item>
+        <item>Kumbhad</item>
+        <item>Ainavare</item>
+        <item>Sevent</item>
+    </string-array>
+
+    <string-array name="village_guhagar">
+        <item>Select Village</item>
+        <item>Adoor</item>
+        <item>Narvan</item>
+        <item>Anjanvel</item>
+        <item>Velaneshwar</item>
+        <item>Palshet</item>
+    </string-array>
+
+
+    <string-array name="village_chiplun">
+        <item>Select Village</item>
+        <item>Adre</item>
+        <item>Asurde</item>
+        <item>Kalambaste</item>
+        <item>Katawadi</item>
+        <item>Chiveli</item>
+    </string-array>
+
+
+    <string-array name="village_dapoli">
+        <item>Select Village</item>
+        <item>Asond</item>
+        <item>Umbar shet</item>
+        <item>Kudavale</item>
+        <item>Dehen</item>
+        <item>Bondivali</item>
+    </string-array>
+
+
+    <string-array name="village_rajapur">
+        <item>Select Village</item>
+        <item>Agarwadi</item>
+        <item>Ansure</item>
+        <item>Oni</item>
+        <item>Jaitapur</item>
+        <item>Shejavali</item>
+    </string-array>
+
+
+    <!--    village for Sindhudurg Taluka-->
+    <string-array name="village_devgad">
+        <item>Select Village</item>
+        <item>Katavan</item>
+        <item>Kunkeshwar</item>
+        <item>Katvaneshwar</item>
+        <item>Mithabao</item>
+        <item>Hindale</item>
+    </string-array>
+
+    <string-array name="village_sawantwadi">
+        <item>Select Village</item>
+        <item>Ajgaon</item>
+        <item>Insuli</item>
+        <item>Kalambist</item>
+        <item>Kunkeri</item>
+        <item>Nirvade</item>
+    </string-array>
+
+
+    <string-array name="village_malvan">
+        <item>Select Village</item>
+        <item>Asgani</item>
+        <item>Anganewadi</item>
+        <item>Golvan</item>
+        <item>Poip</item>
+        <item>Belachiwadi</item>
+    </string-array>
+
+
+    <string-array name="village_kudal">
+        <item>Select Village</item>
+        <item>Akeri</item>
+        <item>Andurle</item>
+        <item>Kasal</item>
+        <item>Chendavan</item>
+        <item>Pavshi</item>
+    </string-array>
+
+
+    <string-array name="village_vengurla">
+        <item>Select Village</item>
+        <item>Aravalli</item>
+        <item>Dabholi</item>
+        <item>Mhapan</item>
+        <item>Redi</item>
+        <item>Sonurli</item>
+    </string-array>
+
+    <!--appointmnet list-->
+    <string-array name="categories">
+        <item>Select Category</item>
+        <item>Certificate</item>
+        <item>Complaint</item>
+        <item>Welfare</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="certificate_services">
+        <item>Select Service</item>
+        <item>Birth Certificate</item>
+        <item>Death Certificate</item>
+        <item>Income Certificate</item>
+        <item>Caste Certificate</item>
+        <item>Residence Certificate</item>
+    </string-array>
+
+    <string-array name="complaint_services">
+        <item>Select Service</item>
+        <item>Water Issue</item>
+        <item>Electricity Problem</item>
+        <item>Road Issue</item>
+        <item>Garbage Issue</item>
+        <item>Street Light Problem</item>
+    </string-array>
+
+    <string-array name="welfare_services">
+        <item>Select Service</item>
+        <item>Pension Service</item>
+        <item>Scholarship Help</item>
+        <item>Ration Card Service</item>
+        <item>Government Scheme Help</item>
+    </string-array>
+
+    <string-array name="other_services">
+        <item>Select Service</item>
+        <item>General Inquiry</item>
+        <item>Meeting with Officer</item>
+        <item>Document Verification</item>
+        <item>Application Follow-up</item>
+        <item>Other Service</item>
+    </string-array>
+</resources>
