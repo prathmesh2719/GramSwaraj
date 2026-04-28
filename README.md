@@ -30,4 +30,4 @@ GramSwaraj is a comprehensive Android application designed to bridge the digital
 
 👨‍💻 Developer
 
-Prathmesh Madhav Mobile App Developer | B.Sc.IT Student | GitHub
+Prathmesh Madhav Mobile App Developer | B.Sc.IT Student
